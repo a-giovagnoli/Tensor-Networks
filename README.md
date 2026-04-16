@@ -1,8 +1,8 @@
 # Introduction to Tensor Networks
 
-📄 **Notes:** [Download PDF](./Introduction to tensor networks.pdf.pdf)
+📄 **Notes:**
 
-A compact introduction to **tensor networks**, covering the main concepts, structures, and algorithms used in quantum many-body physics and quantum information.
+A compact introduction to tensor networks, covering the main concepts, structures, and algorithms used in quantum many-body physics and quantum information.
 
 ---
 
