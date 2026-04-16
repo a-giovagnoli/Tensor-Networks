@@ -45,4 +45,4 @@ A compact introduction to tensor networks, covering the main concepts, structure
 
 ## 🎯 Scope
 
-These notes provide a **self-contained overview** of tensor networks, from linear algebra foundations to modern applications in quantum physics and machine learning.
+These notes provide a self-contained overview of tensor networks, from linear algebra foundations to modern applications in quantum physics and machine learning.
